@@ -1,0 +1,10 @@
+tdcsFOG held-out test set, subjects not in the contest training data: 9 participants, 104 recordings, 1.34 non-freezing hours, 355 episodes (50% shorter than 4 s, median 4.0 s)
+detector                                                       window AUROC  recall@10  cue<=4s@10  cue<=2s@10  recall@20  cue<=4s@20  cue<=2s@20
+per-axis detector (trained on 37 contest training participants)        0.760      0.454       0.217       0.110      0.586       0.355       0.197
+   (20s)
+
+deFOG held-out test set, subjects not in the contest training data: 19 participants, 46 recordings, 19.35 non-freezing hours, 723 episodes (69% shorter than 4 s, median 1.9 s)
+detector                                                       window AUROC  recall@10  cue<=4s@10  cue<=2s@10  recall@20  cue<=4s@20  cue<=2s@20
+per-axis detector (trained on 27 contest training participants)        0.879      0.335       0.170       0.109      0.459       0.284       0.191
+   (13s)
+

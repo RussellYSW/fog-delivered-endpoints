@@ -1,0 +1,11 @@
+freeze-free recording 0.85 h; score above threshold in 6.2% of freeze-free decisions
+
+ confirmation    short episodes (<4 s) with a run    episodes 4 s or longer   freeze-free runs per hour
+       0.50 s                    39/50 (78%)                27/27 (100%)                 149.4
+       0.75 s                    33/50 (66%)                27/27 (100%)                 108.2
+       1.00 s                    27/50 (54%)                25/27 (93%)                  76.5
+       2.00 s                    17/50 (34%)                24/27 (89%)                  28.2
+       3.00 s                     9/50 (18%)                21/27 (78%)                   7.1
+       4.00 s                     3/50 (6%)                17/27 (63%)                   1.2
+
+longest above-threshold run, median: episodes <4 s 1.00 s; episodes >=4 s 4.75 s; freeze-free runs 0.50 s (n=223)

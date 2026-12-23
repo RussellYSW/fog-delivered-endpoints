@@ -1,0 +1,22 @@
+Daphnet: 8 participants, 237 episodes, per-axis features, 1 s decision grid; credit window [onset-3 s, offset+8 s] for every arm
+
+--- budget 10 false alarms per non-freezing hour (one threshold per cohort, best recall within budget) ---
+arm             recall   cue<=0  cue<=2  cue<=4  cue<end  med lat   FA/h  winAUC   by duration: recall/cue<=4
+detect           0.422    0.110   0.228   0.321    0.295     1.66    9.8   0.885   short 0.35/0.26 (n=94)  long 0.47/0.36 (n=143)
+predict 1 s      0.232    0.042   0.118   0.152    0.152     2.00    9.5   0.807   short 0.19/0.15 (n=94)  long 0.26/0.15 (n=143)
+both 1 s         0.447    0.110   0.249   0.329    0.308     1.69    9.8   0.899   short 0.34/0.27 (n=94)  long 0.52/0.37 (n=143)
+predict 2 s      0.312    0.063   0.131   0.177    0.173     2.96    9.8   0.776   short 0.20/0.14 (n=94)  long 0.38/0.20 (n=143)
+both 2 s         0.359    0.097   0.186   0.262    0.241     1.67    9.5   0.883   short 0.30/0.22 (n=94)  long 0.40/0.29 (n=143)
+predict 3 s      0.300    0.059   0.101   0.152    0.143     3.86    9.8   0.795   short 0.20/0.11 (n=94)  long 0.36/0.18 (n=143)
+both 3 s         0.295    0.068   0.156   0.215    0.190     1.88    9.8   0.872   short 0.26/0.22 (n=94)  long 0.32/0.21 (n=143)
+
+--- budget 20 false alarms per non-freezing hour (one threshold per cohort, best recall within budget) ---
+arm             recall   cue<=0  cue<=2  cue<=4  cue<end  med lat   FA/h  winAUC   by duration: recall/cue<=4
+detect           0.544    0.156   0.333   0.430    0.405     1.33   19.2   0.885   short 0.45/0.38 (n=94)  long 0.61/0.46 (n=143)
+predict 1 s      0.422    0.105   0.215   0.304    0.295     1.95   19.5   0.807   short 0.35/0.27 (n=94)  long 0.47/0.33 (n=143)
+both 1 s         0.532    0.160   0.342   0.435    0.414     1.30   19.8   0.899   short 0.43/0.34 (n=94)  long 0.60/0.50 (n=143)
+predict 2 s      0.485    0.105   0.224   0.321    0.312     2.66   19.8   0.776   short 0.39/0.30 (n=94)  long 0.55/0.34 (n=143)
+both 2 s         0.485    0.118   0.245   0.350    0.325     2.00   19.5   0.883   short 0.37/0.30 (n=94)  long 0.56/0.38 (n=143)
+predict 3 s      0.494    0.114   0.198   0.308    0.291     3.16   19.2   0.795   short 0.34/0.29 (n=94)  long 0.59/0.32 (n=143)
+both 3 s         0.422    0.097   0.211   0.308    0.283     2.11   19.5   0.872   short 0.35/0.30 (n=94)  long 0.47/0.31 (n=143)
+

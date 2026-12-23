@@ -1,0 +1,55 @@
+WearGait-PD: 8 participants, 77 episodes, 14 wearable devices, 198 features
+All arms swept to a cap of 8 false alarms per non-freezing hour.
+
+==========================================================================
+EACH DEVICE ALONE
+==========================================================================
+device             features  episode recall  cue within 4 s    FA/h
+Insoles                  29           0.299           0.182     1.2
+Forehead                 13           0.117           0.065     1.2
+L_Ankle                  13           0.130           0.052     1.2
+L_DorsalFoot             13           0.091           0.078     1.2
+L_LatShank               13           0.156           0.065     0.0
+L_MidLatThigh            13           0.078           0.013     1.2
+L_Wrist                  13           0.026           0.013     1.2
+LowerBack                13           0.065           0.065     1.2
+R_Ankle                  13           0.078           0.052     1.2
+R_DorsalFoot             13           0.143           0.078     1.2
+R_LatShank               13           0.078           0.039     1.2
+R_MidLatThigh            13           0.078           0.026     1.2
+R_Wrist                  13           0.026           0.013     1.2
+Xiphoid                  13           0.065           0.039     1.2
+
+==========================================================================
+REMOVING ONE DEVICE FROM THE FULL SET
+==========================================================================
+all fourteen: episode recall 0.377, cue within 4 s 0.221, 1.2 FA/h
+device removed      episode recall   change  cue within 4 s   change
+Insoles                      0.286   -0.091           0.143   -0.078
+Forehead                     0.299   -0.078           0.169   -0.052
+L_Ankle                      0.312   -0.065           0.169   -0.052
+L_DorsalFoot                 0.364   -0.013           0.143   -0.078
+L_LatShank                   0.338   -0.039           0.169   -0.052
+L_MidLatThigh                0.338   -0.039           0.169   -0.052
+L_Wrist                      0.312   -0.065           0.169   -0.052
+LowerBack                    0.299   -0.078           0.143   -0.078
+R_Ankle                      0.286   -0.091           0.169   -0.052
+R_DorsalFoot                 0.390   +0.013           0.247   +0.026
+R_LatShank                   0.312   -0.065           0.182   -0.039
+R_MidLatThigh                0.286   -0.091           0.182   -0.039
+R_Wrist                      0.299   -0.078           0.169   -0.052
+Xiphoid                      0.299   -0.078           0.156   -0.065
+
+==========================================================================
+FORWARD SEARCH, selected on the scored data and therefore an upper bound
+==========================================================================
+step  device added        episode recall  cue within 4 s    FA/h
+1     Insoles                      0.299           0.182     1.2
+2     R_Ankle                      0.312           0.221     1.2
+3     R_MidLatThigh                0.312           0.221     0.0
+4     L_Wrist                      0.312           0.208     1.2
+5     R_LatShank                   0.364           0.221     0.0
+6     L_LatShank                   0.312           0.221     0.0
+
+four devices reach cue within 4 s of 0.208 against 0.221 for all fourteen
+(586s)

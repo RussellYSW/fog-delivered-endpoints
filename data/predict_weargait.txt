@@ -1,0 +1,23 @@
+fog_multimodal_weargait: 8 participants, 77 episodes, 198 features; alarm rule 16-of-20, credit window [onset-3 s, offset+2 s] for every arm
+
+--- cap 8 false alarms per non-freezing hour (per-participant sweep-stop) ---
+arm             recall   cue<=0  cue<=2  cue<=4  cue<end  med lat   FA/h  winAUC   by duration: recall/cue<=4
+detect           0.377    0.026   0.052   0.221    0.182     3.60    1.2   0.904   short 0.18/0.18 (n=50)  long 0.74/0.30 (n=27)
+predict 1 s      0.104    0.052   0.078   0.078    0.065    -0.33    0.0   0.775   short 0.12/0.10 (n=50)  long 0.07/0.04 (n=27)
+both 1 s         0.247    0.013   0.052   0.143    0.143     3.76    1.2   0.895   short 0.06/0.06 (n=50)  long 0.59/0.30 (n=27)
+predict 2 s      0.065    0.026   0.039   0.052    0.039     0.25    0.0   0.748   short 0.10/0.08 (n=50)  long 0.00/0.00 (n=27)
+both 2 s         0.221    0.039   0.091   0.130    0.117     2.75    1.2   0.840   short 0.14/0.12 (n=50)  long 0.37/0.15 (n=27)
+predict 3 s      0.143    0.078   0.143   0.143    0.117    -0.05    0.0   0.759   short 0.20/0.20 (n=50)  long 0.04/0.04 (n=27)
+both 3 s         0.130    0.052   0.065   0.078    0.078     1.26    1.2   0.826   short 0.10/0.08 (n=50)  long 0.19/0.07 (n=27)
+
+--- cap 20 false alarms per non-freezing hour (per-participant sweep-stop) ---
+arm             recall   cue<=0  cue<=2  cue<=4  cue<end  med lat   FA/h  winAUC   by duration: recall/cue<=4
+detect           0.429    0.026   0.104   0.286    0.234     3.60    8.2   0.904   short 0.22/0.22 (n=50)  long 0.81/0.41 (n=27)
+predict 1 s      0.260    0.156   0.195   0.234    0.208    -0.32   14.1   0.775   short 0.26/0.26 (n=50)  long 0.26/0.19 (n=27)
+both 1 s         0.429    0.039   0.117   0.338    0.260     3.04    9.4   0.895   short 0.28/0.28 (n=50)  long 0.70/0.44 (n=27)
+predict 2 s      0.247    0.104   0.195   0.234    0.182     0.07   10.6   0.748   short 0.28/0.28 (n=50)  long 0.19/0.15 (n=27)
+both 2 s         0.299    0.065   0.117   0.221    0.156     2.79   12.9   0.840   short 0.20/0.20 (n=50)  long 0.48/0.26 (n=27)
+predict 3 s      0.273    0.130   0.234   0.260    0.221     0.25   11.8   0.759   short 0.26/0.26 (n=50)  long 0.30/0.26 (n=27)
+both 3 s         0.260    0.091   0.143   0.182    0.143     1.80   11.8   0.826   short 0.22/0.20 (n=50)  long 0.33/0.15 (n=27)
+
+winAUC: median over held-out participants of the AUROC for that arm's own training target (target windows against freeze-free windows outside the excluded guards).

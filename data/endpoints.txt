@@ -1,0 +1,21 @@
+Threshold swept to a cap of 8 false alarms per non-freezing hour; the rate actually delivered is reported for every row.
+Alarm starts within 10 s of one another are collapsed into one reported event.
+
+Zhang: 10 participants, 323 episodes, 88 features, median episode 9.0 s (80% last 4 s or longer)
+  confirmation    recallcue<=min(4s,  cue<=4s alarm prec   FA/h  min lat  med lat
+                            episode)
+  none             0.387       0.176    0.176      0.980    2.9    -0.25     4.25
+  4 of 6           0.381       0.183    0.189      0.983    2.3    -0.00     4.25
+  8 of 12          0.368       0.139    0.142      0.974    3.4     0.25     5.00
+  16 of 20         0.307       0.037    0.043      0.969    3.4     1.25     6.25
+  burden error, 8-of-12 policy: device reports 235 events against 323 annotated episodes; per participant relative error median -58%, range -89% to +129%
+
+WearGait-PD: 8 participants, 77 episodes, 198 features, median episode 2.2 s (35% last 4 s or longer)
+  confirmation    recallcue<=min(4s,  cue<=4s alarm prec   FA/h  min lat  med lat
+                            episode)
+  none             0.260       0.260    0.260      0.955    1.2    -0.41     1.26
+  4 of 6           0.260       0.234    0.247      0.955    1.2    -0.49     1.42
+  8 of 12          0.286       0.247    0.260      0.957    1.2     0.26     2.17
+  16 of 20         0.338       0.143    0.182      0.963    1.2     0.78     3.89
+  burden error, 8-of-12 policy: device reports 23 events against 77 annotated episodes; per participant relative error median -81%, range -100% to -7%
+

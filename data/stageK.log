@@ -1,0 +1,92 @@
+
+========================================================================================================
+==== tdcsFOG ====
+  779 recordings, 62 subjects, 1127 episodes (9s)
+
+--- tdcsFOG: per-feature AUC for the onset label (n=29563, pos=3418) ---
+feature                                          AUC
+  V_loco                                       0.387
+  V_tremble                                    0.481
+  V_loco_r                                     0.393
+  V_trem_r                                     0.465
+  ML_loco                                      0.479
+  ML_tremble                                   0.580
+  ML_loco_r                                    0.525
+  ML_trem_r                                    0.536
+  AP_loco                                      0.336
+  AP_tremble                                   0.533
+  AP_loco_r                                    0.351
+  AP_trem_r                                    0.494
+  --------------------------------------------------
+  ML/AP locomotion power (absolute)            0.671  <-- the idea
+  ML vs AP, both vs own baseline               0.636  <-- the idea
+  ML trembling / AP locomotion                 0.736  <-- the idea
+  soft AND(ML up, AP down)                     0.568  <-- the idea
+  (V+ML tremble) / AP locomotion               0.721  <-- the idea
+
+  K0 magnitude only (all prior stages)
+     monitoring @10=0.156  @15=0.201  @20=0.259  @30=0.338  @50=0.497   | FA/h for 0.50 = 50
+     cue @4 s  @10=0.053  @15=0.081  @20=0.104  @30=0.158  @50=0.285   | FA/h for 0.50 = 135
+     cue @2 s  @10=0.023  @15=0.035  @20=0.051  @30=0.078  @50=0.149   | FA/h for 0.50 = >1000
+
+  K1 per-axis features
+     monitoring @10=0.436  @15=0.499  @20=0.515  @30=0.576  @50=0.669   | FA/h for 0.50 = 17
+     cue @4 s  @10=0.290  @15=0.337  @20=0.356  @30=0.406  @50=0.486   | FA/h for 0.50 = 53
+     cue @2 s  @10=0.173  @15=0.209  @20=0.227  @30=0.255  @50=0.309   | FA/h for 0.50 = >1000
+
+  K2 K1 + explicit ML-vs-AP mismatch
+     monitoring @10=0.488  @15=0.525  @20=0.544  @30=0.584  @50=0.682   | FA/h for 0.50 = 13
+     cue @4 s  @10=0.323  @15=0.360  @20=0.378  @30=0.420  @50=0.484   | FA/h for 0.50 = 52
+     cue @2 s  @10=0.182  @15=0.212  @20=0.239  @30=0.279  @50=0.320   | FA/h for 0.50 = >1000
+
+  K3 mismatch features alone
+     monitoring @10=0.419  @15=0.448  @20=0.477  @30=0.517  @50=0.592   | FA/h for 0.50 = 27
+     cue @4 s  @10=0.265  @15=0.295  @20=0.317  @30=0.350  @50=0.388   | FA/h for 0.50 = 109
+     cue @2 s  @10=0.155  @15=0.174  @20=0.180  @30=0.215  @50=0.263   | FA/h for 0.50 = >1000
+
+========================================================================================================
+==== deFOG ====
+  91 recordings, 38 subjects, 1287 episodes (19s)
+
+--- deFOG: per-feature AUC for the onset label (n=125094, pos=3656) ---
+feature                                          AUC
+  V_loco                                       0.770
+  V_tremble                                    0.807
+  V_loco_r                                     0.647
+  V_trem_r                                     0.669
+  ML_loco                                      0.799
+  ML_tremble                                   0.833
+  ML_loco_r                                    0.657
+  ML_trem_r                                    0.679
+  AP_loco                                      0.730
+  AP_tremble                                   0.818
+  AP_loco_r                                    0.623
+  AP_trem_r                                    0.667
+  --------------------------------------------------
+  ML/AP locomotion power (absolute)            0.780  <-- the idea
+  ML vs AP, both vs own baseline               0.589  <-- the idea
+  ML trembling / AP locomotion                 0.788  <-- the idea
+  soft AND(ML up, AP down)                     0.547  <-- the idea
+  (V+ML tremble) / AP locomotion               0.780  <-- the idea
+
+  K0 magnitude only (all prior stages)
+     monitoring @10=0.156  @15=0.219  @20=0.292  @30=0.422  @50=0.547   | FA/h for 0.50 = 42
+     cue @4 s  @10=0.079  @15=0.113  @20=0.143  @30=0.221  @50=0.313   | FA/h for 0.50 = >1000
+     cue @2 s  @10=0.047  @15=0.070  @20=0.086  @30=0.144  @50=0.208   | FA/h for 0.50 = >1000
+
+  K1 per-axis features
+     monitoring @10=0.303  @15=0.383  @20=0.469  @30=0.591  @50=0.658   | FA/h for 0.50 = 22
+     cue @4 s  @10=0.171  @15=0.228  @20=0.291  @30=0.381  @50=0.448   | FA/h for 0.50 = >1000
+     cue @2 s  @10=0.121  @15=0.161  @20=0.204  @30=0.276  @50=0.328   | FA/h for 0.50 = >1000
+
+  K2 K1 + explicit ML-vs-AP mismatch
+     monitoring @10=0.278  @15=0.373  @20=0.463  @30=0.569  @50=0.677   | FA/h for 0.50 = 23
+     cue @4 s  @10=0.156  @15=0.210  @20=0.270  @30=0.369  @50=0.469   | FA/h for 0.50 = >1000
+     cue @2 s  @10=0.107  @15=0.145  @20=0.200  @30=0.277  @50=0.350   | FA/h for 0.50 = >1000
+
+  K3 mismatch features alone
+     monitoring @10=0.248  @15=0.294  @20=0.349  @30=0.437  @50=0.569   | FA/h for 0.50 = 39
+     cue @4 s  @10=0.129  @15=0.163  @20=0.196  @30=0.259  @50=0.363   | FA/h for 0.50 = >1000
+     cue @2 s  @10=0.081  @15=0.103  @20=0.128  @30=0.174  @50=0.246   | FA/h for 0.50 = >1000
+
+saved stageK_results.npz

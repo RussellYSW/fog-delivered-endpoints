@@ -1,0 +1,27 @@
+WearGait-PD, all-device detector, 8 participants, 77 episodes, 37 recordings; per-participant thresholds from the main analysis (cap 8 false alarms per non-freezing hour)
+
+1. False alarms by the activity in progress when the alarm started (caps 8 and 20 per non-freezing hour)
+   activity                 freeze-free h FA, cap 8 per hour  FA, cap 20 per hour
+   walking                           0.30         0      0.0           1      3.3
+   balance or unlabelled             0.20         0      0.0           2     10.1
+   unlabelled                        0.15         1      6.5           4     25.8
+   turning                           0.07         0      0.0           1     14.2
+   standing                          0.05         0      0.0           0      0.0
+   sitting                           0.05         0      0.0           0      0.0
+   transfer                          0.02         0      0.0           0      0.0
+   all                               0.85         1      1.2           8      9.4
+
+2. Episodes by the activity at onset
+   activity                 episodes median dur  recall cue<=4 s cue<end med lat
+   turning                        41        2.0   0.366    0.244   0.317     3.5
+   walking                        29        2.4   0.448    0.241   0.414     3.6
+   transfer                        3        1.2   0.333    0.000   0.000     4.9
+   balance or unlabelled           3        2.2   0.000    0.000   0.000     nan
+   unlabelled                      1        4.7   0.000    0.000   0.000     nan
+   all                            77        2.2   0.377    0.221   0.325     3.6
+
+3. Two thresholds per participant, turning against everything else, total budget unchanged
+   policy                                  recall cue<=4 s cue<end  FA/h   short recall/cue  long recall/cue
+   one threshold                            0.377    0.221   0.325   1.2   0.18/0.18 (n=50)   0.74/0.30 (n=27)
+   label-free, equal rate per context       0.403    0.286   0.338   1.2   0.18/0.18 (n=50)   0.81/0.48 (n=27)
+   oracle pair, upper bound                 0.403    0.221   0.325   1.2   0.18/0.18 (n=50)   0.81/0.30 (n=27)

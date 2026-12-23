@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.bak*
+.DS_Store
+# raw recordings are never committed; see README for where to download them
+raw/
+# large derived feature and embedding files (rebuilt by the scripts)
+data/*_anticip_emb_*.npz
+data/oof_predictions_6cohort.npz
+data/stageF_tune_*.npz
+data/multimodal_features.npz
+data/weargait_multimodal.npz
+data/_before_defog_fix/
+# contest test labels and model predictions (rebuilt by the contest scripts)
+data/_kaggle*
+data/kaggle_winner_predictions*.npz

@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+# only for the deep-learning and pretrained-model stages (fog_stageF.py, fog_stageG.py, extract_anticip_multi.py)
+torch>=2.0
+momentfm
+# only for the free-living scripts
+pyarrow
+# only for run_kaggle_winner.py, in its own environment
+# tensorflow

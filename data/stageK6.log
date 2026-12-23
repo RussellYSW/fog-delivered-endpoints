@@ -1,0 +1,95 @@
+axis derivation check against documented conventions
+  cohort       |cos| with documented V   |cos| with documented ML
+  Daphnet                        0.991                      0.763
+  Turning                        0.234                      0.631
+  tdcsFOG                        0.983                      0.966
+  deFOG                          0.980                      0.982
+  (1.00 = the derivation recovers the documented axis exactly)
+
+
+====================================================================================================
+==== Daphnet ==== 35 rec, 10 subj, 237 episodes (10s)
+  mismatch-feature AUC: 0.672  0.615  0.694  0.586  0.727   (best 0.727)
+  K0 magnitude only (all prior stages)   mon@10=0.139 mon@20=0.257  cue4@10=0.084 cue4@20=0.127  | FA/h for mon 0.50 = 42
+  K1 per-axis features                   mon@10=0.333 mon@20=0.447  cue4@10=0.207 cue4@20=0.304  | FA/h for mon 0.50 = 23
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.359 mon@20=0.468  cue4@10=0.215 cue4@20=0.295  | FA/h for mon 0.50 = 23
+  K3 mismatch features alone             mon@10=0.236 mon@20=0.300  cue4@10=0.131 cue4@20=0.186  | FA/h for mon 0.50 = 78
+
+====================================================================================================
+==== Turning ==== 71 rec, 35 subj, 173 episodes (4s)
+  mismatch-feature AUC: 0.522  0.515  0.648  0.498  0.692   (best 0.692)
+  K0 magnitude only (all prior stages)   mon@10=0.227 mon@20=0.273  cue4@10=0.036 cue4@20=0.073  | FA/h for mon 0.50 = 50
+  K1 per-axis features                   mon@10=0.318 mon@20=0.518  cue4@10=0.100 cue4@20=0.182  | FA/h for mon 0.50 = 20
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.455 mon@20=0.482  cue4@10=0.173 cue4@20=0.218  | FA/h for mon 0.50 = 22
+  K3 mismatch features alone             mon@10=0.173 mon@20=0.282  cue4@10=0.064 cue4@20=0.118  | FA/h for mon 0.50 = 50
+
+====================================================================================================
+==== FoG-STAR ==== 75 rec, 21 subj, 80 episodes (2s)
+  mismatch-feature AUC: 0.588  0.455  0.535  0.496  0.497   (best 0.588)
+  K0 magnitude only (all prior stages)   mon@10=0.158 mon@20=0.491  cue4@10=0.035 cue4@20=0.246  | FA/h for mon 0.50 = 22
+  K1 per-axis features                   mon@10=0.404 mon@20=0.667  cue4@10=0.211 cue4@20=0.368  | FA/h for mon 0.50 = 14
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.404 mon@20=0.632  cue4@10=0.193 cue4@20=0.316  | FA/h for mon 0.50 = 14
+  K3 mismatch features alone             mon@10=0.175 mon@20=0.228  cue4@10=0.053 cue4@20=0.053  | FA/h for mon 0.50 = 82
+
+====================================================================================================
+==== Zhang ==== 20 rec, 6 subj, 152 episodes (15s)
+  mismatch-feature AUC: 0.743  0.685  0.701  0.599  0.690   (best 0.743)
+  K0 magnitude only (all prior stages)   mon@10=0.243 mon@20=0.289  cue4@10=0.112 cue4@20=0.145  | FA/h for mon 0.50 = 43
+  K1 per-axis features                   mon@10=0.355 mon@20=0.520  cue4@10=0.184 cue4@20=0.257  | FA/h for mon 0.50 = 18
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.336 mon@20=0.487  cue4@10=0.125 cue4@20=0.211  | FA/h for mon 0.50 = 20
+  K3 mismatch features alone             mon@10=0.164 mon@20=0.230  cue4@10=0.046 cue4@20=0.072  | FA/h for mon 0.50 = 38
+
+====================================================================================================
+==== tdcsFOG ==== 779 rec, 62 subj, 1127 episodes (21s)
+  mismatch-feature AUC: 0.550  0.552  0.624  0.514  0.610   (best 0.624)
+  K0 magnitude only (all prior stages)   mon@10=0.156 mon@20=0.259  cue4@10=0.053 cue4@20=0.104  | FA/h for mon 0.50 = 50
+  K1 per-axis features                   mon@10=0.424 mon@20=0.525  cue4@10=0.282 cue4@20=0.354  | FA/h for mon 0.50 = 19
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.392 mon@20=0.477  cue4@10=0.246 cue4@20=0.311  | FA/h for mon 0.50 = 22
+  K3 mismatch features alone             mon@10=0.248 mon@20=0.327  cue4@10=0.135 cue4@20=0.183  | FA/h for mon 0.50 = 55
+
+====================================================================================================
+==== deFOG ==== 91 rec, 38 subj, 1287 episodes (80s)
+  mismatch-feature AUC: 0.649  0.565  0.667  0.533  0.673   (best 0.673)
+  K0 magnitude only (all prior stages)   mon@10=0.156 mon@20=0.292  cue4@10=0.079 cue4@20=0.143  | FA/h for mon 0.50 = 42
+  K1 per-axis features                   mon@10=0.305 mon@20=0.455  cue4@10=0.168 cue4@20=0.285  | FA/h for mon 0.50 = 25
+  K2 K1 + explicit ML-vs-AP mismatch     mon@10=0.280 mon@20=0.418  cue4@10=0.161 cue4@20=0.260  | FA/h for mon 0.50 = 26
+  K3 mismatch features alone             mon@10=0.144 mon@20=0.208  cue4@10=0.068 cue4@20=0.111  | FA/h for mon 0.50 = 91
+
+
+================================================================================================================
+SUMMARY -- gain from decomposing the axes, all cohorts
+================================================================================================================
+
+--- monitoring @10 FA/h ---
+arm                                       Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     MEAN
+-----------------------------------------------------------------------------------------------------------------
+K0 magnitude only (all prior stages)        0.139      0.227      0.158      0.243      0.156      0.156    0.180
+K1 per-axis features                        0.333      0.318      0.404      0.355      0.424      0.305    0.356
+K2 K1 + explicit ML-vs-AP mismatch          0.359      0.455      0.404      0.336      0.392      0.280    0.371
+K3 mismatch features alone                  0.236      0.173      0.175      0.164      0.248      0.144    0.190
+
+--- monitoring @20 FA/h ---
+arm                                       Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     MEAN
+-----------------------------------------------------------------------------------------------------------------
+K0 magnitude only (all prior stages)        0.257      0.273      0.491      0.289      0.259      0.292    0.310
+K1 per-axis features                        0.447      0.518      0.667      0.520      0.525      0.455    0.522
+K2 K1 + explicit ML-vs-AP mismatch          0.468      0.482      0.632      0.487      0.477      0.418    0.494
+K3 mismatch features alone                  0.300      0.282      0.228      0.230      0.327      0.208    0.262
+
+--- cue @4 s, @10 FA/h ---
+arm                                       Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     MEAN
+-----------------------------------------------------------------------------------------------------------------
+K0 magnitude only (all prior stages)        0.084      0.036      0.035      0.112      0.053      0.079    0.067
+K1 per-axis features                        0.207      0.100      0.211      0.184      0.282      0.168    0.192
+K2 K1 + explicit ML-vs-AP mismatch          0.215      0.173      0.193      0.125      0.246      0.161    0.185
+K3 mismatch features alone                  0.131      0.064      0.053      0.046      0.135      0.068    0.083
+
+--- cue @4 s, @20 FA/h ---
+arm                                       Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     MEAN
+-----------------------------------------------------------------------------------------------------------------
+K0 magnitude only (all prior stages)        0.127      0.073      0.246      0.145      0.104      0.143    0.139
+K1 per-axis features                        0.304      0.182      0.368      0.257      0.354      0.285    0.292
+K2 K1 + explicit ML-vs-AP mismatch          0.295      0.218      0.316      0.211      0.311      0.260    0.269
+K3 mismatch features alone                  0.186      0.118      0.053      0.072      0.183      0.111    0.120
+
+saved stageK6_results.npz

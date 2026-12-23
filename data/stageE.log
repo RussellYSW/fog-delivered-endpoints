@@ -1,0 +1,84 @@
+  loaded Daphnet: 35 recordings
+  loaded Turning: 71 recordings
+  loaded FoG-STAR: 88 recordings
+  loaded Zhang: 26 recordings
+  loaded tdcsFOG: 832 recordings
+
+====================================================================================================
+==== Daphnet ====
+  recordings=31 subjects=8 folds=5 onset-positive seconds=944  (0s)
+  E0 frozen MOMENT + MLP             timely@2s=0.143  timely@4s=0.304  monitor recall=0.536   [6s]
+  E1 frozen MOMENT + context         timely@2s=0.211  timely@4s=0.346  monitor recall=0.527   [10s]
+  E2 from-scratch streaming CNN      timely@2s=0.084  timely@4s=0.131  monitor recall=0.287   [28s]
+  E3 from-scratch, 3-seed ensemble   timely@2s=0.089  timely@4s=0.131  monitor recall=0.304   [77s]
+  E4 from-scratch, all-cohort pooled timely@2s=0.042  timely@4s=0.080  monitor recall=0.241   [297s]
+
+====================================================================================================
+==== Turning ====
+  recordings=24 subjects=13 folds=5 onset-positive seconds=438  (0s)
+  E0 frozen MOMENT + MLP             timely@2s=0.027  timely@4s=0.045  monitor recall=0.127   [1s]
+  E1 frozen MOMENT + context         timely@2s=0.027  timely@4s=0.055  monitor recall=0.255   [3s]
+  E2 from-scratch streaming CNN      timely@2s=0.064  timely@4s=0.064  monitor recall=0.109   [11s]
+  E3 from-scratch, 3-seed ensemble   timely@2s=0.064  timely@4s=0.109  monitor recall=0.245   [36s]
+  E4 from-scratch, all-cohort pooled timely@2s=0.018  timely@4s=0.027  monitor recall=0.136   [257s]
+
+====================================================================================================
+==== FoG-STAR ====
+  recordings=35 subjects=8 folds=5 onset-positive seconds=240  (0s)
+  E0 frozen MOMENT + MLP             timely@2s=0.033  timely@4s=0.083  monitor recall=0.217   [1s]
+  E1 frozen MOMENT + context         timely@2s=0.083  timely@4s=0.117  monitor recall=0.233   [2s]
+  E2 from-scratch streaming CNN      timely@2s=0.033  timely@4s=0.117  monitor recall=0.300   [15s]
+  E3 from-scratch, 3-seed ensemble   timely@2s=0.050  timely@4s=0.067  monitor recall=0.133   [48s]
+  E4 from-scratch, all-cohort pooled timely@2s=0.017  timely@4s=0.017  monitor recall=0.017   [273s]
+
+====================================================================================================
+==== Zhang ====
+  recordings=22 subjects=5 folds=5 onset-positive seconds=630  (0s)
+  E0 frozen MOMENT + MLP             timely@2s=0.044  timely@4s=0.089  monitor recall=0.234   [2s]
+  E1 frozen MOMENT + context         timely@2s=0.076  timely@4s=0.184  monitor recall=0.418   [4s]
+  E2 from-scratch streaming CNN      timely@2s=0.051  timely@4s=0.076  monitor recall=0.184   [17s]
+  E3 from-scratch, 3-seed ensemble   timely@2s=0.038  timely@4s=0.139  monitor recall=0.297   [54s]
+  E4 from-scratch, all-cohort pooled timely@2s=0.025  timely@4s=0.076  monitor recall=0.152   [285s]
+
+====================================================================================================
+==== tdcsFOG ====
+  recordings=524 subjects=37 folds=5 onset-positive seconds=4261  (0s)
+  E0 frozen MOMENT + MLP             timely@2s=0.098  timely@4s=0.179  monitor recall=0.388   [11s]
+  E1 frozen MOMENT + context         timely@2s=0.110  timely@4s=0.215  monitor recall=0.438   [24s]
+  E2 from-scratch streaming CNN      timely@2s=0.062  timely@4s=0.122  monitor recall=0.279   [188s]
+  E3 from-scratch, 3-seed ensemble   timely@2s=0.063  timely@4s=0.125  monitor recall=0.287   [785s]
+  E4 from-scratch, all-cohort pooled timely@2s=0.048  timely@4s=0.118  monitor recall=0.262   [1108s]
+
+
+================================================================================================================
+STAGE E SUMMARY -- subject-grouped 5-fold, FA <= 10/h
+================================================================================================================
+
+--- CUEING timely recall, tolerance 2 s ---
+arm                                     Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG     MEAN
+----------------------------------------------------------------------------------------------------
+E0 frozen MOMENT + MLP                    0.143      0.027      0.033      0.044      0.098    0.069
+E1 frozen MOMENT + context                0.211      0.027      0.083      0.076      0.110    0.102
+E2 from-scratch streaming CNN             0.084      0.064      0.033      0.051      0.062    0.059
+E3 from-scratch, 3-seed ensemble          0.089      0.064      0.050      0.038      0.063    0.061
+E4 from-scratch, all-cohort pooled        0.042      0.018      0.017      0.025      0.048    0.030
+
+--- CUEING timely recall, tolerance 4 s ---
+arm                                     Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG     MEAN
+----------------------------------------------------------------------------------------------------
+E0 frozen MOMENT + MLP                    0.304      0.045      0.083      0.089      0.179    0.140
+E1 frozen MOMENT + context                0.346      0.055      0.117      0.184      0.215    0.183
+E2 from-scratch streaming CNN             0.131      0.064      0.117      0.076      0.122    0.102
+E3 from-scratch, 3-seed ensemble          0.131      0.109      0.067      0.139      0.125    0.114
+E4 from-scratch, all-cohort pooled        0.080      0.027      0.017      0.076      0.118    0.064
+
+--- MONITORING episode recall ---
+arm                                     Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG     MEAN
+----------------------------------------------------------------------------------------------------
+E0 frozen MOMENT + MLP                    0.536      0.127      0.217      0.234      0.388    0.300
+E1 frozen MOMENT + context                0.527      0.255      0.233      0.418      0.438    0.374
+E2 from-scratch streaming CNN             0.287      0.109      0.300      0.184      0.279    0.232
+E3 from-scratch, 3-seed ensemble          0.304      0.245      0.133      0.297      0.287    0.253
+E4 from-scratch, all-cohort pooled        0.241      0.136      0.017      0.152      0.262    0.161
+
+saved stageE_results.npz

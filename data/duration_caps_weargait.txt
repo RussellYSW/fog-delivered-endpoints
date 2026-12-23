@@ -1,0 +1,24 @@
+
+WearGait-PD, all fourteen devices, cap 0 false alarms per non-freezing hour
+  false alarms 0 over 0.85 non-freezing hours (51 min), pooled 0.0/h; detected 28/77; cued within 4 s 16/77
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s            36            8        4     32         4   
+  2-4 s           14            7        4     10         4   
+  4-8 s           16            6        9      7         5   
+  8-16 s          11            2       11      0         3   NLS033 9/9, NLS124 2/2
+
+WearGait-PD, all fourteen devices, cap 2 false alarms per non-freezing hour
+  false alarms 0 over 0.85 non-freezing hours (51 min), pooled 0.0/h; detected 28/77; cued within 4 s 16/77
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s            36            8        4     32         4   
+  2-4 s           14            7        4     10         4   
+  4-8 s           16            6        9      7         5   
+  8-16 s          11            2       11      0         3   NLS033 9/9, NLS124 2/2
+
+WearGait-PD, all fourteen devices, cap 8 false alarms per non-freezing hour
+  false alarms 1 over 0.85 non-freezing hours (51 min), pooled 1.2/h; detected 29/77; cued within 4 s 17/77
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s            36            8        4     32         4   
+  2-4 s           14            7        5      9         5   
+  4-8 s           16            6        9      7         5   
+  8-16 s          11            2       11      0         3   NLS033 9/9, NLS124 2/2

@@ -1,0 +1,118 @@
+building Zhang multimodal features ...
+    Z001 task_1.txt             steps=  354 episodes= 10 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z001 task_2.txt             steps=  325 episodes= 12 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z001 task_3.txt             steps=   22 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z001 task_4.txt             steps=   24 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z002 task_1.txt             steps=  236 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z002 task_2.txt             steps=  232 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z002 task_3.txt             steps=   19 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z002 task_4.txt             steps=   22 episodes=  1 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z003 task_1.txt             steps= 1280 episodes= 21 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z003 task_2.txt             steps=  624 episodes= 21 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z003 task_3.txt             steps=   69 episodes=  6 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z003 task_4.txt             steps=   68 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z004 task_1.txt             steps=  181 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z004 task_2.txt             steps=  353 episodes= 13 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z004 task_3.txt             steps=   20 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z004 task_4.txt             steps=   25 episodes=  1 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z004 task_5.txt             steps=   30 episodes=  1 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z005 task_1.txt             steps=  237 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z005 task_2.txt             steps=   14 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z005 task_3.txt             steps=   15 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z006 task_1.txt             steps=  447 episodes=  9 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z006 task_2.txt             steps=  468 episodes=  9 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z006 task_3.txt             steps=   59 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z006 task_4.txt             steps=   59 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z007 task_1.txt             steps=  290 episodes= 13 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z007 task_2.txt             steps=  280 episodes= 11 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z007 task_3.txt             steps=   43 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z007 task_4.txt             steps=   45 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_1.txt             steps=  430 episodes=  9 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_2.txt             steps=  360 episodes= 10 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_3.txt             steps=   43 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_4.txt             steps=   21 episodes=  1 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_5.txt             steps=   18 episodes=  1 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_1.txt             steps=  366 episodes= 11 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_2.txt             steps=  368 episodes=  9 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_3.txt             steps=   65 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z008 task_4.txt             steps=   34 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_1.txt             steps=  191 episodes=  5 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_2.txt             steps=  231 episodes= 12 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_3.txt             steps=  275 episodes= 15 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_4.txt             steps=   16 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_5.txt             steps=   19 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z009 task_6.txt             steps=   18 episodes=  2 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z010 task_1.txt             steps=  797 episodes= 15 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z010 task_2.txt             steps=  637 episodes= 14 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z010 task_3.txt             steps=   73 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z010 task_4.txt             steps=   72 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z011 task_1.txt             steps=  582 episodes= 23 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z011 task_2.txt             steps=  446 episodes= 22 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z011 task_3.txt             steps=   59 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z011 task_4.txt             steps=   46 episodes=  3 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z012 task_1.txt             steps=  512 episodes=  7 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z012 task_2.txt             steps=   71 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z012 task_3.txt             steps=   60 episodes=  0 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+    Z012 task_4.txt             steps=  367 episodes=  5 eeg:24 emg:12 sc:4 imu_all:56 imu_waist:7
+  55 recordings, 12 subjects (48s)
+
+H0 waist accelerometer (= paper)     dim=  7 n=5
+   monitoring recall : @5=0.089  @10=0.184  @15=0.259  @20=0.285  @30=0.386  @50=0.525
+   timely@4s         : @5=0.038  @10=0.063  @15=0.089  @20=0.101  @30=0.120  @50=0.234
+   timely@2s         : @5=0.019  @10=0.038  @15=0.057  @20=0.063  @30=0.070  @50=0.177
+H1 + all 4 IMUs                      dim= 56 n=10
+   monitoring recall : @5=0.272  @10=0.359  @15=0.449  @20=0.511  @30=0.628  @50=0.771
+   timely@4s         : @5=0.149  @10=0.220  @15=0.260  @20=0.331  @30=0.381  @50=0.511
+   timely@2s         : @5=0.050  @10=0.115  @15=0.155  @20=0.223  @30=0.257  @50=0.347
+H2 + EMG/ECG                         dim= 68 n=10
+   monitoring recall : @5=0.279  @10=0.384  @15=0.458  @20=0.517  @30=0.616  @50=0.743
+   timely@4s         : @5=0.161  @10=0.223  @15=0.285  @20=0.325  @30=0.399  @50=0.529
+   timely@2s         : @5=0.065  @10=0.115  @15=0.149  @20=0.186  @30=0.232  @50=0.334
+H3 + EEG                             dim= 80 n=10
+   monitoring recall : @5=0.288  @10=0.341  @15=0.399  @20=0.471  @30=0.567  @50=0.684
+   timely@4s         : @5=0.198  @10=0.238  @15=0.279  @20=0.328  @30=0.406  @50=0.495
+   timely@2s         : @5=0.108  @10=0.149  @15=0.183  @20=0.220  @30=0.285  @50=0.384
+H4 ALL modalities                    dim= 96 n=10
+   monitoring recall : @5=0.223  @10=0.331  @15=0.455  @20=0.542  @30=0.607  @50=0.746
+   timely@4s         : @5=0.158  @10=0.226  @15=0.300  @20=0.365  @30=0.412  @50=0.551
+   timely@2s         : @5=0.093  @10=0.136  @15=0.195  @20=0.248  @30=0.291  @50=0.427
+H5 EEG only (no inertial)            dim= 24 n=10
+   monitoring recall : @5=0.068  @10=0.152  @15=0.195  @20=0.220  @30=0.282  @50=0.362
+   timely@4s         : @5=0.025  @10=0.053  @15=0.074  @20=0.084  @30=0.099  @50=0.139
+   timely@2s         : @5=0.012  @10=0.031  @15=0.050  @20=0.056  @30=0.071  @50=0.099
+
+======================================================================================================================
+STAGE H -- Zhang, modality ablation, across false-alarm budgets
+======================================================================================================================
+
+--- MONITORING episode recall ---
+arm                                   dim      @5/h     @10/h     @15/h     @20/h     @30/h     @50/h
+-----------------------------------------------------------------------------------------------------
+H0 waist accelerometer (= paper)        7     0.089     0.184     0.259     0.285     0.386     0.525
+H1 + all 4 IMUs                        56     0.272     0.359     0.449     0.511     0.628     0.771
+H2 + EMG/ECG                           68     0.279     0.384     0.458     0.517     0.616     0.743
+H3 + EEG                               80     0.288     0.341     0.399     0.471     0.567     0.684
+H4 ALL modalities                      96     0.223     0.331     0.455     0.542     0.607     0.746
+H5 EEG only (no inertial)              24     0.068     0.152     0.195     0.220     0.282     0.362
+
+--- CUEING timely recall, 4 s tolerance ---
+arm                                   dim      @5/h     @10/h     @15/h     @20/h     @30/h     @50/h
+-----------------------------------------------------------------------------------------------------
+H0 waist accelerometer (= paper)        7     0.038     0.063     0.089     0.101     0.120     0.234
+H1 + all 4 IMUs                        56     0.149     0.220     0.260     0.331     0.381     0.511
+H2 + EMG/ECG                           68     0.161     0.223     0.285     0.325     0.399     0.529
+H3 + EEG                               80     0.198     0.238     0.279     0.328     0.406     0.495
+H4 ALL modalities                      96     0.158     0.226     0.300     0.365     0.412     0.551
+H5 EEG only (no inertial)              24     0.025     0.053     0.074     0.084     0.099     0.139
+
+--- CUEING timely recall, 2 s tolerance ---
+arm                                   dim      @5/h     @10/h     @15/h     @20/h     @30/h     @50/h
+-----------------------------------------------------------------------------------------------------
+H0 waist accelerometer (= paper)        7     0.019     0.038     0.057     0.063     0.070     0.177
+H1 + all 4 IMUs                        56     0.050     0.115     0.155     0.223     0.257     0.347
+H2 + EMG/ECG                           68     0.065     0.115     0.149     0.186     0.232     0.334
+H3 + EEG                               80     0.108     0.149     0.183     0.220     0.285     0.384
+H4 ALL modalities                      96     0.093     0.136     0.195     0.248     0.291     0.427
+H5 EEG only (no inertial)              24     0.012     0.031     0.050     0.056     0.071     0.099
+
+saved stageH_results.npz

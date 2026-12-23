@@ -1,0 +1,55 @@
+
+====================================================================================================
+==== Daphnet ====
+  recordings=35  onset-positive windows=944  (6s)
+  C1 gait-arrest, onset label      timely@2s=0.034  timely@4s=0.080  monitor recall=0.156  lat=4s  n=8   [14s]
+  C2 gait-arrest, majority label   timely@2s=0.013  timely@4s=0.025  monitor recall=0.110  lat=6s  n=8   [21s]
+
+====================================================================================================
+==== Turning ====
+  recordings=71  onset-positive windows=643  (5s)
+  C1 gait-arrest, onset label      timely@2s=0.055  timely@4s=0.118  monitor recall=0.264  lat=7s  n=13   [14s]
+  C2 gait-arrest, majority label   timely@2s=0.027  timely@4s=0.064  monitor recall=0.209  lat=14s  n=13   [23s]
+
+====================================================================================================
+==== FoG-STAR ====
+  recordings=88  onset-positive windows=304  (2s)
+  C1 gait-arrest, onset label      timely@2s=0.018  timely@4s=0.053  monitor recall=0.281  lat=8s  n=7   [7s]
+  C2 gait-arrest, majority label   timely@2s=0.053  timely@4s=0.070  monitor recall=0.263  lat=12s  n=7   [11s]
+
+====================================================================================================
+==== Zhang ====
+  recordings=26  onset-positive windows=625  (16s)
+  C1 gait-arrest, onset label      timely@2s=0.057  timely@4s=0.095  monitor recall=0.209  lat=5s  n=5   [21s]
+  C2 gait-arrest, majority label   timely@2s=0.013  timely@4s=0.025  monitor recall=0.101  lat=8s  n=5   [26s]
+
+====================================================================================================
+==== tdcsFOG ====
+  recordings=832  onset-positive windows=4272  (21s)
+  C1 gait-arrest, onset label      timely@2s=0.062  timely@4s=0.118  monitor recall=0.230  lat=4s  n=37   [46s]
+  C2 gait-arrest, majority label   timely@2s=0.032  timely@4s=0.054  monitor recall=0.196  lat=9s  n=37   [67s]
+
+====================================================================================================
+==== deFOG ====
+  recordings=91  onset-positive windows=4946  (85s)
+  C1 gait-arrest, onset label      timely@2s=0.059  timely@4s=0.092  monitor recall=0.210  lat=3s  n=28   [139s]
+  C2 gait-arrest, majority label   timely@2s=0.055  timely@4s=0.103  monitor recall=0.225  lat=4s  n=28   [186s]
+
+
+==============================================================================================================
+STAGE C SUMMARY -- timely recall at FA <= 10/h
+==============================================================================================================
+
+--- tolerance 2 s ---
+variant                               Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     mean
+-------------------------------------------------------------------------------------------------------------
+C1 gait-arrest, onset label             0.034      0.055      0.018      0.057      0.062      0.059    0.047
+C2 gait-arrest, majority label          0.013      0.027      0.053      0.013      0.032      0.055    0.032
+
+--- tolerance 4 s ---
+variant                               Daphnet    Turning   FoG-STAR      Zhang    tdcsFOG      deFOG     mean
+-------------------------------------------------------------------------------------------------------------
+C1 gait-arrest, onset label             0.080      0.118      0.053      0.095      0.118      0.092    0.092
+C2 gait-arrest, majority label          0.025      0.064      0.070      0.025      0.054      0.103    0.057
+
+saved stageC_results.npz

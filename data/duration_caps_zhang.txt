@@ -1,0 +1,27 @@
+
+Zhang, all four modalities, cap 0 false alarms per non-freezing hour
+  false alarms 0 over 1.74 non-freezing hours (104 min), pooled 0.0/h; detected 71/323; cued within 4 s 7/323
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s             5            3        0      5         0   
+  2-4 s           58            7        0     58         0   
+  4-8 s           87           10        5     82         1   
+  8-16 s          81           10       19     62         5   Z010 0/13, Z007 8/12, Z003 7/11, Z001 2/10, Z008 0/9, Z004 2/8, Z011 0/8, Z006 0/6, Z012 0/3, Z009 0/1
+  >=16 s          92            9       47     45         1   Z008 4/20, Z003 19/19, Z010 1/14, Z006 3/12, Z011 3/8, Z007 7/7, Z012 5/7, Z001 4/4, Z004 1/1
+
+Zhang, all four modalities, cap 2 false alarms per non-freezing hour
+  false alarms 0 over 1.74 non-freezing hours (104 min), pooled 0.0/h; detected 71/323; cued within 4 s 7/323
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s             5            3        0      5         0   
+  2-4 s           58            7        0     58         0   
+  4-8 s           87           10        5     82         1   
+  8-16 s          81           10       19     62         5   Z010 0/13, Z007 8/12, Z003 7/11, Z001 2/10, Z008 0/9, Z004 2/8, Z011 0/8, Z006 0/6, Z012 0/3, Z009 0/1
+  >=16 s          92            9       47     45         1   Z008 4/20, Z003 19/19, Z010 1/14, Z006 3/12, Z011 3/8, Z007 7/7, Z012 5/7, Z001 4/4, Z004 1/1
+
+Zhang, all four modalities, cap 8 false alarms per non-freezing hour
+  false alarms 5 over 1.74 non-freezing hours (104 min), pooled 2.9/h; detected 90/323; cued within 4 s 12/323
+  duration  episodes participants detected missed cued<=4 s   by participant, detected/total
+  <2 s             5            3        0      5         0   
+  2-4 s           58            7        0     58         0   
+  4-8 s           87           10        7     80         2   
+  8-16 s          81           10       26     55         8   Z010 0/13, Z007 8/12, Z003 7/11, Z001 8/10, Z008 0/9, Z004 2/8, Z011 0/8, Z006 1/6, Z012 0/3, Z009 0/1
+  >=16 s          92            9       57     35         2   Z008 4/20, Z003 19/19, Z010 9/14, Z006 3/12, Z011 5/8, Z007 7/7, Z012 5/7, Z001 4/4, Z004 1/1

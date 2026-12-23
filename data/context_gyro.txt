@@ -1,0 +1,22 @@
+WearGait-PD: turning from the lower-back gyroscope, |yaw| > 15 deg/s smoothed over 0.5 s, against GeneralEvent Turn/TurnToSit on 11013 labelled 0.25 s windows (37 recordings)
+  sensitivity 0.719, specificity 0.776, labelled turning windows 1898, detected 3402
+  median |yaw| during labelled turning 26.4 deg/s, elsewhere 8.3 deg/s
+  threshold sweep (deg/s: sensitivity, specificity): 5: 0.93, 0.35  10: 0.82, 0.59  15: 0.72, 0.78  20: 0.61, 0.88  25: 0.52, 0.94  30: 0.45, 0.97  40: 0.36, 0.99  50: 0.28, 1.00  60: 0.20, 1.00
+  two thresholds per participant at cap 8, turning context from labels or from the gyroscope
+  policy                                        recall cue<=4 s cue<end  FA/h  long recall/cue
+  one threshold                                  0.377    0.221   0.325   1.2  0.74/0.30
+  pair, annotated turning                        0.403    0.286   0.338   1.2  0.81/0.48
+  pair, gyroscope turning                        0.403    0.325   0.338   1.2  0.74/0.52
+
+FoG-STAR: 7 participants, 57 episodes, 30/30 recordings matched; gyroscope turning in 26% of decision windows  (4s)
+  share of samples flagged as turning by activity code: 0: 0.95, 1: 0.14, 2: 0.00, 3: 0.32, 4: 0.09, 5: 0.08, 6: 0.32, 7: 0.38
+  episodes by activity code: 1: 5, 6: 18, 7: 34
+  policy, budget 20 per hour                    recall cue<=4 s cue<end  FA/h  long recall/cue
+  one threshold                                  0.333    0.193   0.316  19.2  0.32/0.17
+  pair, gyroscope turning, label-free            0.368    0.193   0.333  19.2  0.38/0.19
+
+Turning: 13 participants, 110 episodes, 24/24 recordings matched; gyroscope turning in 59% of decision windows  (9s)
+  policy, budget 20 per hour                    recall cue<=4 s cue<end  FA/h  long recall/cue
+  one threshold                                  0.518    0.182   0.355  20.0  0.70/0.20
+  pair, gyroscope turning, label-free            0.445    0.145   0.318  20.0  0.57/0.11
+
